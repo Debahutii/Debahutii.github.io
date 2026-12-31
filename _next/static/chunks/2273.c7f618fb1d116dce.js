@@ -457,7 +457,7 @@
       let r = "pdf-frame",
         i = 430,
         a = 860,
-        o = "invitima-pdf";
+        o = "";
       function u() {
         try {
           return (

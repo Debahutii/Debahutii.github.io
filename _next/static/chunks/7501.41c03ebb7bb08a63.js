@@ -180,7 +180,7 @@
           className: n = "",
           height: s = 34,
           size: u = 40,
-          alt: d = "Invitima",
+          alt: d = "Debahuti",
           priority: f = !1,
         } = e;
         return "mark" === t
@@ -659,7 +659,7 @@
           return c;
         },
       });
-      let l = r("invitima.com") || "invitima.com",
+      let l = r("") || "",
         i = l.split(":")[0],
         o = l.includes("localhost") ? "http" : "https",
         a = "".concat(o, "://").concat(l);
@@ -671,7 +671,7 @@
               .concat(null == e ? void 0 : e.subdomain, ".")
               .concat(l);
       }
-      r("https://invitima.com");
+      r("");
     },
   },
 ]);
