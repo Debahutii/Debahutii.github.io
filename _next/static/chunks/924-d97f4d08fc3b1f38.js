@@ -223,8 +223,8 @@
           frame: f("couple/frame.webp"),
           width: 760,
           height: 1025,
-          bride: f("couple/bride.webp"),
-          groom: f("couple/groom.webp"),
+          bride: f("couple/bride.jpg"),
+          groom: f("couple/groom.jpg"),
           window: {
             left: "20.1%",
             top: "18.9%",

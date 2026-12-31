@@ -102,7 +102,6 @@
             photo: t("R"),
             about:
               "Loves cricket, old Bollywood songs, and his mother's rajma chawal.",
-            instagram: "rahul.verma",
           },
           bride: {
             firstName: "Debahuti",
@@ -111,7 +110,6 @@
             motherName: "Smt Tarulata Mohanty",
             photo: t("P"),
             about: "A classical dancer who never says no to a road trip.",
-            instagram: "priya.sharma",
           },
           coupleQuote: "Do dil ek jaan, ab shuru hoga naya safar.",
           hashtag: "#DebahutiWedsRavi",
