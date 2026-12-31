@@ -190,7 +190,7 @@
             width: 1024,
             height: 1536,
             names: { x: 49.6, y: 28.9, width: 58 },
-            blessing: { x: 50, y: 21.8, size: 3.1 },
+            blessing: { x: 50, y: 8.5, size: 3.1 },
             flames: [
               { left: "4.6%", top: "76.9%" },
               { left: "95.4%", top: "76.9%" },
@@ -290,13 +290,13 @@
           },
         },
         I = [
-          { src: f("gallery/couple.jpg"), caption: "The Royal Couple" },
-          { src: f("gallery/courtyard.jpg"), caption: "The Palace Courtyard" },
+          { src: f("gallery/couple.jpg"), caption: "Mukteshwar Temple" },
+          { src: f("gallery/courtyard.jpg"), caption: "Hotel Crystal Crown" },
           { src: f("gallery/mandap.jpg"), caption: "The Wedding Mandap" },
           { src: f("gallery/haldi.jpg"), caption: "Haldi Morning" },
-          { src: f("gallery/lake.jpg"), caption: "Lakeside Evening" },
-          { src: f("gallery/jharokha.jpg"), caption: "The Jharokha" },
-          { src: f("gallery/gate.jpg"), caption: "The Palace Gates" },
+          { src: f("gallery/lake.jpg"), caption: "Lingaraj Temple" },
+          { src: f("gallery/jharokha.webp"), caption: "Inside the Hall" },
+          { src: f("gallery/gate.jpg"), caption: "The Ram Mandir" },
         ],
         S = {
           frame: f("events/sign/frame.webp"),
@@ -4074,7 +4074,7 @@
           className: "overflow-hidden py-16 md:py-28",
           children: [
             (0, n.jsx)(ed, {
-              kicker: "Moments to treasure",
+              kicker: "Places to explore",
               children: "Gallery",
             }),
             (0, n.jsx)(G, {
@@ -6212,7 +6212,7 @@
                         sectionRef: k,
                         first: E[_[0]].first,
                         second: E[_[1]].first,
-                        dateLabel: C ? I : "",
+                        dateLabel: I,
                         placeLabel: O,
                       }),
                       !1 !== s.showCountdown &&
