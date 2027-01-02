@@ -175,7 +175,7 @@
           blessing: "॥ श्री गणेशाय नमः ॥",
           alt: "A Maharashtrian bride and groom under a flower-decked temple mandap at sunset",
           desktop: {
-            image: f("hero/mandap-desktop-v2.png"),
+            image: f("hero/mandap-desktop-v2-optimized.jpg"),
             width: 1672,
             height: 941,
             names: { x: 50.1, y: 27.4, width: 30 },
@@ -186,7 +186,7 @@
             ],
           },
           mobile: {
-            image: f("hero/mandap-mobile-v2.png"),
+            image: f("hero/mandap-mobile-v2-optimized.jpg"),
             width: 1024,
             height: 1536,
             names: { x: 49.6, y: 28.9, width: 58 },
@@ -290,9 +290,9 @@
           },
         },
         I = [
-          { src: f("gallery/couple.jpg"), caption: "Mukteshwar Temple" },
+          { src: f("gallery/couple-optimized.jpg"), caption: "Mukteshwar Temple" },
           { src: f("gallery/courtyard.jpg"), caption: "Hotel Crystal Crown" },
-          { src: f("gallery/mandap.jpg"), caption: "The Wedding Mandap" },
+          { src: f("gallery/mandap-optimized.jpg"), caption: "The Wedding Mandap" },
           { src: f("gallery/haldi.jpg"), caption: "Haldi Morning" },
           { src: f("gallery/lake.jpg"), caption: "Lingaraj Temple" },
           { src: f("gallery/jharokha.webp"), caption: "Inside the Hall" },

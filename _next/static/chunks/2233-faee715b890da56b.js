@@ -233,13 +233,13 @@
               name: "Sri Sudama Sharma",
               relation: "Father of the Groom",
               side: "groom",
-              photo: "/templates/shubh-vivah/family/groom-father.png"
+              photo: "/templates/shubh-vivah/family/groom-father-optimized.jpg"
             },
             {
               name: "Smt Kapoor Devi",
               relation: "Mother of the Groom",
               side: "groom",
-              photo: "/templates/shubh-vivah/family/groom-mother.png"
+              photo: "/templates/shubh-vivah/family/groom-mother-optimized.jpg"
             },
             // {
             //   name: "Rohan Verma",
@@ -250,19 +250,19 @@
               name: "Sri Sitakanta Patnaik",
               relation: "Father of the Bride",
               side: "bride",
-              photo: "/templates/shubh-vivah/family/bride-father.png"
+              photo: "/templates/shubh-vivah/family/bride-father-optimized.jpg"
             },
             {
               name: "Smt Tarulata Mohanty",
               relation: "Mother of the Bride",
               side: "bride",
-              photo: "/templates/shubh-vivah/family/bride-mother.png"
+              photo: "/templates/shubh-vivah/family/bride-mother-optimized.jpg"
             },
             {
               name: "Swati Patnaik",
               relation: "Sister of the Bride",
               side: "bride",
-                photo: "/templates/shubh-vivah/family/bride-sister.png"
+                photo: "/templates/shubh-vivah/family/bride-sister-optimized.jpg"
             },
           ],
           contacts: [
